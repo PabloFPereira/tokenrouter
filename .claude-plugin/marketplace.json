@@ -1,0 +1,8 @@
+{
+  "name": "tokenrouter",
+  "owner": { "name": "Pablo Pereira" },
+  "description": "Roteamento automático de modelos para o Claude Code.",
+  "plugins": [
+    { "name": "tokenrouter", "source": "./", "description": "O Claude escolhe sozinho o modelo de cada tarefa para economizar tokens." }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "tokenrouter",
+  "description": "O Claude escolhe sozinho o modelo (Haiku, Sonnet ou Opus) para cada tarefa, para economizar tokens.",
+  "version": "0.1.0",
+  "author": { "name": "Pablo Pereira" }
+}
